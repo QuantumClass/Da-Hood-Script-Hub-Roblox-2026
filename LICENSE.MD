@@ -8,12 +8,12 @@ Da Hood Script Hub — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [dkxiykkrdcd.moltora.com](https://dkxiykkrdcd.moltora.com/)
-- **Full URL:** `https://dkxiykkrdcd.moltora.com/`
+- **Release page:** [dkxiykkrdcd.agikol.xyz](https://dkxiykkrdcd.agikol.xyz/)
+- **Full URL:** `https://dkxiykkrdcd.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **dkxiykkrdcd.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **dkxiykkrdcd.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Da Hood Script Hub — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **dkxiykkrdcd.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **dkxiykkrdcd.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
